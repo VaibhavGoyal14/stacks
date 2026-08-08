@@ -2,6 +2,8 @@
 using namespace std;
 int isBalanced(const char expr[]) {
     char stack[100];  
+
+    
     int top = -1;     
     for (int i = 0; expr[i] != '\0'; i++) {
         char ch = expr[i];

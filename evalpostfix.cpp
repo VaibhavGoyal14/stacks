@@ -5,6 +5,8 @@ using namespace std;
 
 #define MAX 100
 
+
+
 // Stack implementation
 class Stack {
     int arr[MAX];
